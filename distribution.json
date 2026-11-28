@@ -189,8 +189,8 @@
         {
           "path": "mods/aureane-world-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-world-2.0.0.jar",
-          "sha1": "174d9c82e299725bf81198b2f2c9c6218848bd3a",
-          "size": 2244963
+          "sha1": "18e23b90354924167de0e1735587169c48370ee7",
+          "size": 2284061
         },
         {
           "path": "mods/fabric-api-0.141.6+1.21.11.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-28T18:03:12.271Z",
+  "updated": "2026-11-28T18:59:45.199Z",
   "games": [
     {
       "id": "nerys",
