@@ -147,8 +147,8 @@
         {
           "path": "mods/aureane-core-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-core-2.0.0.jar",
-          "sha1": "f62ebffbd77250ec956e27b157268eb257189ce5",
-          "size": 2277772
+          "sha1": "5418d01a9dd23296dbd844031282e949008e9c89",
+          "size": 2279116
         },
         {
           "path": "mods/aureane-cosmetics-2.0.0.jar",
@@ -177,8 +177,8 @@
         {
           "path": "mods/aureane-staff-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-staff-2.0.0.jar",
-          "sha1": "dd9120527b1dc7887a57d54c67325f61a2a9e4bf",
-          "size": 274183
+          "sha1": "40a556800b48e3da313a186feeb69b0f54db7975",
+          "size": 274857
         },
         {
           "path": "mods/aureane-tech-2.0.0.jar",
@@ -189,8 +189,8 @@
         {
           "path": "mods/aureane-world-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-world-2.0.0.jar",
-          "sha1": "1c1c5e9184693cd862e285eee3f118eaf1b871cc",
-          "size": 2243786
+          "sha1": "174d9c82e299725bf81198b2f2c9c6218848bd3a",
+          "size": 2244963
         },
         {
           "path": "mods/fabric-api-0.141.6+1.21.11.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-28T17:35:36.980Z",
+  "updated": "2026-11-28T18:03:12.271Z",
   "games": [
     {
       "id": "nerys",
