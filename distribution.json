@@ -141,20 +141,20 @@
         {
           "path": "mods/aureane-cinematic-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-cinematic-2.0.0.jar",
-          "sha1": "1ff798370858b657fcd2baa428c4e6c647f8a43d",
-          "size": 2475720
+          "sha1": "423c1164d23a6be23509e9db0d25188dcf9b6cc6",
+          "size": 2476433
         },
         {
           "path": "mods/aureane-core-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-core-2.0.0.jar",
-          "sha1": "58d51cad92c8abc16a9cfcfb0db0d14205f916f8",
-          "size": 2157580
+          "sha1": "3ece51e04339b20a0ad31a123c44a23c68d5dcc8",
+          "size": 2167926
         },
         {
           "path": "mods/aureane-cosmetics-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-cosmetics-2.0.0.jar",
-          "sha1": "821a5578e3d3e5e6df88f625786bac1e740bb4e5",
-          "size": 682338
+          "sha1": "d27400548080170dae611abe397631d3f7236a14",
+          "size": 685531
         },
         {
           "path": "mods/aureane-factions-2.0.0.jar",
@@ -165,8 +165,8 @@
         {
           "path": "mods/aureane-pass-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-pass-2.0.0.jar",
-          "sha1": "b25b1f9e08d75ca29399f761d61a61a99f58ef85",
-          "size": 270114
+          "sha1": "48bf541b4e2cccf50e88c6e4ce4c81514f7274eb",
+          "size": 269992
         },
         {
           "path": "mods/aureane-perms-2.0.0.jar",
@@ -177,8 +177,8 @@
         {
           "path": "mods/aureane-staff-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-staff-2.0.0.jar",
-          "sha1": "59b5dce3347688872843690109dde6b110411c5d",
-          "size": 265238
+          "sha1": "5885d40e20477ff7eeb97d25fd6d10ae63edc799",
+          "size": 265531
         },
         {
           "path": "mods/aureane-tech-2.0.0.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-28T11:57:01.689Z",
+  "updated": "2026-11-28T12:25:49.967Z",
   "games": [
     {
       "id": "nerys",
