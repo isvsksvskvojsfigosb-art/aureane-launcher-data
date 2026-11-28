@@ -147,8 +147,8 @@
         {
           "path": "mods/aureane-core-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-core-2.0.0.jar",
-          "sha1": "199eb2aae1aad3db54e0d1890f5473b7aa34f4e3",
-          "size": 2223165
+          "sha1": "0c4c6cca6b8ab03492842220207eaae01f36f4cf",
+          "size": 2276878
         },
         {
           "path": "mods/aureane-cosmetics-2.0.0.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-28T16:39:51.995Z",
+  "updated": "2026-11-28T17:16:32.356Z",
   "games": [
     {
       "id": "nerys",
