@@ -141,8 +141,8 @@
         {
           "path": "mods/aureane-cinematic-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-cinematic-2.0.0.jar",
-          "sha1": "6149a08b0df28938d957f1772b64b1b480c5d32c",
-          "size": 2662116
+          "sha1": "09184d195aa9623f2b79215dc4d38763c788b595",
+          "size": 2700629
         },
         {
           "path": "mods/aureane-core-2.0.0.jar",
@@ -203,18 +203,12 @@
           "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/DsBJ7HB2/skinlayers3d-fabric-1.11.4-mc1.21.11.jar",
           "sha1": "38e389c21847593e447f3af341135ba0ca8829fc",
           "size": 1914056
-        },
-        {
-          "path": "mods/worldedit-mod-7.4.2.jar",
-          "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/oY3E2pzA/worldedit-mod-7.4.2.jar",
-          "sha1": "2f5c35ab2d0dffa1be99ed6016132596949e59b3",
-          "size": 6970159
         }
       ],
       "order": 10
     }
   ],
-  "updated": "2026-11-29T04:43:36.256Z",
+  "updated": "2026-11-29T05:00:02.833Z",
   "games": [
     {
       "id": "nerys",
