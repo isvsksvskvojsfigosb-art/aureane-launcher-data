@@ -141,8 +141,8 @@
         {
           "path": "mods/aureane-cinematic-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-cinematic-2.0.0.jar",
-          "sha1": "0eaec96e7e3c0da7a4cd426fc5ce40be88e0d5a7",
-          "size": 2738445
+          "sha1": "a575ab3ebe5a6dccb4783c1ad4b30d7d4db3771b",
+          "size": 2749393
         },
         {
           "path": "mods/aureane-core-2.0.0.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-29T05:26:09.348Z",
+  "updated": "2026-11-29T05:47:04.817Z",
   "games": [
     {
       "id": "nerys",
