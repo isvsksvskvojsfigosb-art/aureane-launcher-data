@@ -183,8 +183,8 @@
         {
           "path": "mods/aureane-tech-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-tech-2.0.0.jar",
-          "sha1": "4896216f9b44ef6b19e5c77926e526118036363c",
-          "size": 1449126
+          "sha1": "4917c2e24b048469242f4d6832d0c02ed805c364",
+          "size": 1458807
         },
         {
           "path": "mods/aureane-world-2.0.0.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-28T18:59:45.199Z",
+  "updated": "2026-11-29T00:42:41.454Z",
   "games": [
     {
       "id": "nerys",
