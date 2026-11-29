@@ -183,14 +183,14 @@
         {
           "path": "mods/aureane-tech-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-tech-2.0.0.jar",
-          "sha1": "4917c2e24b048469242f4d6832d0c02ed805c364",
-          "size": 1458807
+          "sha1": "b1fb1947b9c3d14cf1e03ecefcffd0c693c6a5ee",
+          "size": 1462477
         },
         {
           "path": "mods/aureane-world-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-world-2.0.0.jar",
-          "sha1": "18e23b90354924167de0e1735587169c48370ee7",
-          "size": 2284061
+          "sha1": "e4f6ff275a30ec56455a59c16514e2686e588002",
+          "size": 2284362
         },
         {
           "path": "mods/fabric-api-0.141.6+1.21.11.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-29T00:42:41.454Z",
+  "updated": "2026-11-29T00:59:22.024Z",
   "games": [
     {
       "id": "nerys",
