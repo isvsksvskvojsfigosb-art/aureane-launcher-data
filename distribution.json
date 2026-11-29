@@ -147,8 +147,8 @@
         {
           "path": "mods/aureane-core-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-core-2.0.0.jar",
-          "sha1": "5418d01a9dd23296dbd844031282e949008e9c89",
-          "size": 2279116
+          "sha1": "c5ed93aa883a713ad92f51414c1e8b958dae63d7",
+          "size": 2282168
         },
         {
           "path": "mods/aureane-cosmetics-2.0.0.jar",
@@ -183,8 +183,8 @@
         {
           "path": "mods/aureane-tech-2.0.0.jar",
           "url": "https://raw.githubusercontent.com/isvsksvskvojsfigosb-art/aureane-launcher-data/main/files/aureane/mods/aureane-tech-2.0.0.jar",
-          "sha1": "b1fb1947b9c3d14cf1e03ecefcffd0c693c6a5ee",
-          "size": 1462477
+          "sha1": "1d875e26961184917ab1c38f6fa5b438c21a4c32",
+          "size": 1717368
         },
         {
           "path": "mods/aureane-world-2.0.0.jar",
@@ -208,7 +208,7 @@
       "order": 10
     }
   ],
-  "updated": "2026-11-29T00:59:22.024Z",
+  "updated": "2026-11-29T02:03:27.173Z",
   "games": [
     {
       "id": "nerys",
